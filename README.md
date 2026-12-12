@@ -48,5 +48,7 @@ Erleta Mehmeti
 
 Learta Mehmeti
 
+Hessa Perolli
+
 Project: Titanic Machine Learning
 
